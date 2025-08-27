@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateus Soares | Links</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white flex flex-col items-center min-h-screen p-6">
+
+    <!-- Foto e Nome -->
+    <div class="flex flex-col items-center mt-8">
+        <img src="photo_5006170260985982608_y.jpg" alt="Foto de Mateus" class="w-32 h-32 rounded-full shadow-lg border-4 border-cyan-400">
+        <h1 class="text-2xl font-bold mt-4">Mateus Soares Souza</h1>
+        <p class="text-gray-400 text-sm mt-1">Analista de Dados | Business Intelligence | Criador de Conteúdo</p>
+    </div>
+
+    <!-- Links -->
+    <div class="mt-8 space-y-4 w-full max-w-sm">
+        <a href="https://www.linkedin.com/in/mateus-soares-9bb200362" target="_blank" class="flex items-center justify-center gap-2 bg-cyan-500 hover:bg-cyan-600 text-white py-3 rounded-xl shadow-lg transition duration-300">
+            <i class="fab fa-linkedin text-lg"></i> LinkedIn
+        </a>
+
+        <a href="https://twitter.com/SoaressTeu?s=09" target="_blank" class="flex items-center justify-center gap-2 bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-xl shadow-lg transition duration-300">
+            <i class="fab fa-twitter text-lg"></i> Twitter
+        </a>
+
+        <a href="https://www.instagram.com/soaresmatts?igsh=NzZ6cTIyZjRteWhy" target="_blank" class="flex items-center justify-center gap-2 bg-pink-500 hover:bg-pink-600 text-white py-3 rounded-xl shadow-lg transition duration-300">
+            <i class="fab fa-instagram text-lg"></i> Instagram
+        </a>
+
+        <a href="Mateus Soares Souza Analista de Dados  Business Intelligence1.pdf" target="_blank" class="flex items-center justify-center gap-2 bg-gray-700 hover:bg-gray-800 text-white py-3 rounded-xl shadow-lg transition duration-300">
+            <i class="fas fa-file-pdf text-lg"></i> Visualizar Currículo
+        </a>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="mt-10 text-gray-500 text-sm">
+        © 2025 Mateus Soares Souza. Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
